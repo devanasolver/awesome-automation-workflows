@@ -109,6 +109,7 @@ Workflows that call LLMs and agents.
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) ![stars](https://img.shields.io/github/stars/crewAIInc/crewAI?style=flat&label=%E2%98%85) - Framework for orchestrating role-playing AI agents. _(MIT)_
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) ![stars](https://img.shields.io/github/stars/langchain-ai/langgraph?style=flat&label=%E2%98%85) - Library for building stateful, multi-step agents as graphs. _(MIT)_
 - [langgenius/dify](https://github.com/langgenius/dify) ![stars](https://img.shields.io/github/stars/langgenius/dify?style=flat&label=%E2%98%85) - Platform for building LLM apps with workflows and RAG. _(check repo)_
+- [manor-os/manor-ai](https://github.com/manor-os/manor-ai) ![stars](https://img.shields.io/github/stars/manor-os/manor-ai?style=flat&label=%E2%98%85) - Manor AI builds AI workspaces for businesses; try it in the cloud or run it locally with Docker Compose (by the author). _(check repo)_
 
 ## Home and device automation
 
