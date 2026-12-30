@@ -24,6 +24,14 @@
     "last_commit": "2026-10-17"
   },
   {
+    "repo": "manor-os/manor-ai",
+    "category": "ai",
+    "description": "Manor AI builds AI workspaces for businesses; try it in the cloud or run it locally with Docker Compose (by the author).",
+    "license": "NOASSERTION",
+    "verified": "2026-12-29",
+    "last_commit": "2026-12-30"
+  },
+  {
     "repo": "browser-use/browser-use",
     "category": "browser",
     "description": "Make websites accessible for AI agents.",
